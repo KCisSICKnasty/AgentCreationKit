@@ -1,12 +1,28 @@
 {
+  "author": "kcissicknasty",
   "game": "fo4",
   "game_dir": "D:/SteamLibrary/steamapps/common/Fallout 4",
-  "xedit_exe": "F:/xEdit 4.1.5q/xFOEdit.exe",
+  "xedit_exe": "D:/xEdit 4.1.5q/xFOEdit.exe",
+  "xedit_read_only": true,
   "work_dir": "F:/Claude/Script Library/Agent Creation Kit/runs",
   "outputs_dir": "F:/Claude/Claude outputs",
   "duckdb_index": "D:/Claude/sicknasty-index/suite-index.duckdb",
   "duckdb_read_only": true,
   "mo2": "D:/SICKnasty Suite",
   "mo2_read_only": true,
-  "game_launch": null
+  "game_launch": null,
+  "env_overrides": {
+    "game_dir": "LIBNASTY_FO4_ROOT",
+    "xedit_exe": "LIBNASTY_XEDIT",
+    "outputs_dir": "LIBNASTY_OUTPUTS_ROOT",
+    "duckdb_index": "LIBNASTY_DUCKDB",
+    "mo2": "LIBNASTY_MO2_ROOT"
+  },
+  "active_mods": [
+    "Radhorses",
+    "FCOMiC",
+    "PALADIN",
+    "Cohesion"
+  ],
+  "cross_mod_patch_hub": "Cohesion"
 }
