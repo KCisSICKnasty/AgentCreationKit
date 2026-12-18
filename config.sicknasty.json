@@ -1,0 +1,12 @@
+{
+  "game": "fo4",
+  "game_dir": "D:/SteamLibrary/steamapps/common/Fallout 4",
+  "xedit_exe": "F:/xEdit 4.1.5q/xFOEdit.exe",
+  "work_dir": "F:/Claude/Script Library/Agent Creation Kit/runs",
+  "outputs_dir": "F:/Claude/Claude outputs",
+  "duckdb_index": "D:/Claude/sicknasty-index/suite-index.duckdb",
+  "duckdb_read_only": true,
+  "mo2": "D:/SICKnasty Suite",
+  "mo2_read_only": true,
+  "game_launch": null
+}
