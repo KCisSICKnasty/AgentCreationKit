@@ -19,10 +19,15 @@
     "mo2": "LIBNASTY_MO2_ROOT"
   },
   "active_mods": [
-    "Radhorses",
     "FCOMiC",
     "PALADIN",
-    "Cohesion"
+    "Radhorses",
+    "Bad Blood",
+    "Cohesion",
+    "Coyote-Tobacco-Chew",
+    "MERGEnasty",
+    "CURATEnasty",
+    "STAGEnasty"
   ],
   "cross_mod_patch_hub": "Cohesion"
 }
